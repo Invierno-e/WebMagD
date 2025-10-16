@@ -1,0 +1,5 @@
+{
+  "name": "Digital Magazine Editor",
+  "description": "A web-based editor to design and layout digital magazine pages with movable text blocks and custom backgrounds. Users can format text, change fonts, add images, and export the entire magazine as a high-quality PDF.",
+  "requestFramePermissions": []
+}
